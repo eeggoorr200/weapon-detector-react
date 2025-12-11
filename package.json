@@ -1,0 +1,20 @@
+{
+  "name": "weapon-detector-react",
+  "homepage": "https://github.com/eeggoorr200/weapon_detect.git",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "start": "cd server && npm start",
+    "predeploy": "cd client && npm run build",
+    "deploy": "gh-pages -d client/build",
+    "client": "cd client && npm start",
+    "server": "cd server && npm run dev",
+    "dev": "concurrently \"npm run server\" \"npm run client\"",
+    "build": "cd client && npm run build",
+    "install-all": "npm install && cd client && npm install && cd ../server && npm install"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2",
+    "gh-pages": "^6.3.0"
+  }
+}

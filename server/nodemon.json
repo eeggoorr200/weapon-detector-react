@@ -1,0 +1,11 @@
+{
+  "ignore": [
+    "data/**/*",
+    "uploads/**/*",
+    "**/data/**",
+    "**/uploads/**",
+    "*.log"
+  ],
+  "ext": "js"
+}
+

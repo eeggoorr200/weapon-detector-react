@@ -1,0 +1,32 @@
+[
+  {
+    "username": "admin",
+    "password": "admin123",
+    "role": "admin"
+  },
+  {
+    "username": "guard",
+    "password": "guard123",
+    "role": "user"
+  },
+  {
+    "username": "admin2",
+    "password": "admin2123",
+    "role": "admin"
+  },
+  {
+    "username": "guard2",
+    "password": "guard2123",
+    "role": "user"
+  },
+  {
+    "username": "guard3",
+    "password": "guard3123",
+    "role": "user"
+  },
+  {
+    "username": "guard4",
+    "password": "guard4123",
+    "role": "user"
+  }
+]

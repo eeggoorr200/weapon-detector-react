@@ -1,0 +1,20 @@
+[
+  {
+    "id": "59d871da-2768-48c1-9932-61f5bcad12c5",
+    "author": "guard4",
+    "text": "дополнение к заметки guard4",
+    "createdAt": "2025-12-09T16:59:40.745Z"
+  },
+  {
+    "id": "a79e75bc-635d-4499-8e4e-81ffbd48dd93",
+    "author": "guard4",
+    "text": "новая заметка от guard4",
+    "createdAt": "2025-12-09T16:59:26.117Z"
+  },
+  {
+    "id": "da52bafa-9ddf-41c6-8de5-f64781dc5d27",
+    "author": "guard",
+    "text": "заметка от guard",
+    "createdAt": "2025-12-09T16:28:43.049Z"
+  }
+]
